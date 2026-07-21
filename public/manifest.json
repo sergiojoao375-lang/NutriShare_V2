@@ -1,0 +1,28 @@
+{
+  "name": "NutriShare",
+  "short_name": "NutriShare",
+  "description": "Liga doadores de comida a quem precisa, evitando o desperdício alimentar",
+  "start_url": "/mapa",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1E3A2B",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
