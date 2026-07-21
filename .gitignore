@@ -35,3 +35,7 @@ public/workbox-*.js.map
 supabase.exe
 .next/
 node_modules/
+
+supabase.exe
+.next/
+node_modules/
